@@ -1,0 +1,4 @@
+*.pem
+ids.sh
+__pycache__/
+*.zip
